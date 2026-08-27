@@ -9,11 +9,13 @@ description = "Classical computer-vision experiments for degraded DataMatrix rec
 readme = "README.md"
 requires-python = ">=3.11"
 authors = [{ name = "Aroosh Ahmad" }]
-dependencies = []
+dependencies = [
+  "numpy>=1.26",
+  "opencv-python-headless>=4.8.1.78",
+]
 
 [project.optional-dependencies]
 synthetic = [
-  "numpy>=1.26",
   "Pillow>=10",
   "zxing-cpp>=3.0.0",
 ]

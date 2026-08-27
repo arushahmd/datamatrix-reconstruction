@@ -11,6 +11,12 @@ The repository is being developed incrementally. It does not yet implement degra
 - Foundational geometry and image-shape data types
 - Standards-compliant synthetic DataMatrix fixture generation
 - Clean-symbol round-trip validation using ZXing-C++
+- Deterministic synthetic degradation utilities:
+  - Gaussian blur
+  - Additive Gaussian noise
+  - Contrast reduction
+  - Brightness adjustment
+  - Rectangular occlusion
 
 [ZXing-C++](https://github.com/zxing-cpp/zxing-cpp) is used only as an external standards implementation for fixture generation and validation. DataMatrix encoding and decoding are not presented as original work, and no third-party source code is vendored here.
 
@@ -31,7 +37,7 @@ Development is proceeding through the following stages:
 
 ```text
 synthetic symbol generation [implemented]
-→ controlled degradation [planned]
+→ controlled degradation [implemented]
 → preprocessing [planned]
 → geometric rectification [planned]
 → grid inference [planned]
@@ -40,4 +46,12 @@ synthetic symbol generation [implemented]
 → quantitative evaluation [planned]
 ```
 
-Only the first stage is implemented.
+```text
+clean synthetic symbol
+        ↓
+controlled degradation
+        ↓
+degraded synthetic fixture
+```
+
+Controlled synthetic degradations are test fixtures and are not claimed to reproduce the full distribution of real industrial imaging failures. Preprocessing, geometry, grid inference, reconstruction, and evaluation remain planned and are not implemented.

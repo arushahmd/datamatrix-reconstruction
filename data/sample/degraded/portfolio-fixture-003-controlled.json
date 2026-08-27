@@ -1,0 +1,58 @@
+{
+  "height": 80,
+  "operations": [
+    {
+      "name": "contrast",
+      "parameters": {
+        "factor": 0.72,
+        "midpoint": 127.5
+      }
+    },
+    {
+      "name": "brightness",
+      "parameters": {
+        "shift": -18.0
+      }
+    },
+    {
+      "name": "gaussian_blur",
+      "parameters": {
+        "kernel_size": 5,
+        "sigma": 1.0
+      }
+    },
+    {
+      "name": "gaussian_noise",
+      "parameters": {
+        "bit_generator": "PCG64",
+        "mean": 0.0,
+        "standard_deviation": 8.0
+      }
+    },
+    {
+      "name": "occlusion",
+      "parameters": {
+        "boxes": [
+          [
+            24,
+            24,
+            12,
+            12
+          ],
+          [
+            52,
+            40,
+            8,
+            16
+          ]
+        ],
+        "fill_value": 255
+      }
+    }
+  ],
+  "pixel_sha256": "96ad90042e5881750988d6ff6780d6a3864a037d4079f75a54ef26523b99be98",
+  "seed": 3103,
+  "source_fixture": "portfolio-fixture-003",
+  "source_pixel_sha256": "8ca8634ff79e45c21902c197bf44abe0844d14827f636867de097a33e884c648",
+  "width": 80
+}

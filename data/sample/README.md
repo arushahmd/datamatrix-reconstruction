@@ -1,5 +1,8 @@
 # Synthetic sample fixtures
 
-Every sample in `clean/` is generated synthetically from a fictional, neutral payload. The files exist only for deterministic testing and demonstration.
+All data in this directory is synthetic:
 
-No proprietary training data, historical industrial imagery, internal coordinates, or other historical assets are included. These clean generated symbols are fixture-integrity examples and are not evidence of reconstruction performance.
+- `clean/` contains standards-compliant synthetic source symbols generated from fictional, neutral payloads.
+- `degraded/` contains deterministic transformations of those synthetic sources. Each JSON file records the source hash, operation parameters, seed, and degraded pixel hash.
+
+No proprietary training data, historical or industrial imagery, internal coordinates, or other historical assets are used. The degraded examples exist for software testing and evaluation development; they are not evidence of successful reconstruction.
