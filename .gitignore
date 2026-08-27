@@ -1,0 +1,33 @@
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging output
+build/
+dist/
+*.egg-info/
+
+# IDE and notebook metadata
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# Generated data, experiments, and outputs
+/data/generated/
+/artifacts/
+/checkpoints/
+/experiments/
+/outputs/
+/runs/
+
+# Generated model artifacts
+*.pt
+*.pth
+*.ckpt
