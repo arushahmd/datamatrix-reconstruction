@@ -4,7 +4,15 @@
 
 This is a fresh, self-contained implementation inspired by earlier professional computer-vision experimentation. Proprietary datasets, models, images, coordinates, and internal assets are not included.
 
-The repository is being developed incrementally. Phase 1 contains only Python package infrastructure, foundational geometry types, tests, and continuous-integration configuration. It does not yet implement symbol generation, degradation, reconstruction, decoding, or evaluation algorithms.
+The repository is being developed incrementally. It does not yet implement degradation, reconstruction, or evaluation algorithms.
+
+## Implemented
+
+- Foundational geometry and image-shape data types
+- Standards-compliant synthetic DataMatrix fixture generation
+- Clean-symbol round-trip validation using ZXing-C++
+
+[ZXing-C++](https://github.com/zxing-cpp/zxing-cpp) is used only as an external standards implementation for fixture generation and validation. DataMatrix encoding and decoding are not presented as original work, and no third-party source code is vendored here.
 
 ## Development
 
@@ -19,17 +27,17 @@ python -m pytest
 
 ## Planned scope
 
-Future work may progress through the following stages:
+Development is proceeding through the following stages:
 
 ```text
-synthetic symbol
-→ controlled degradation
-→ preprocessing
-→ geometric rectification
-→ grid inference
-→ module reconstruction
-→ optional standard decoder
-→ quantitative evaluation
+synthetic symbol generation [implemented]
+→ controlled degradation [planned]
+→ preprocessing [planned]
+→ geometric rectification [planned]
+→ grid inference [planned]
+→ module reconstruction [planned]
+→ optional standard decoder integration [planned]
+→ quantitative evaluation [planned]
 ```
 
-These stages describe the intended direction; they are not all implemented yet.
+Only the first stage is implemented.

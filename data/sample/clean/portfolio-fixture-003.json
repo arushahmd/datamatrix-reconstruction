@@ -1,0 +1,10 @@
+{
+  "generator": "ZXing-C++",
+  "generator_version": "3.1.1",
+  "height": 80,
+  "payload": "PORTFOLIO-FIXTURE-003",
+  "pixel_sha256": "8ca8634ff79e45c21902c197bf44abe0844d14827f636867de097a33e884c648",
+  "quiet_zone": true,
+  "scale": 4,
+  "width": 80
+}

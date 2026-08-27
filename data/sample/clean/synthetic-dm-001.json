@@ -1,0 +1,10 @@
+{
+  "generator": "ZXing-C++",
+  "generator_version": "3.1.1",
+  "height": 56,
+  "payload": "SYNTHETIC-DM-001",
+  "pixel_sha256": "de29adbc2d3078cd82992b520bdce92177e59a916970036215b73fd33a6ca6df",
+  "quiet_zone": true,
+  "scale": 4,
+  "width": 112
+}
