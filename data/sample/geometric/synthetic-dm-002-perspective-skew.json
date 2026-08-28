@@ -1,0 +1,159 @@
+{
+  "distorted": {
+    "fill_value": 255,
+    "height": 56,
+    "interpolation": "linear",
+    "pixel_sha256": "ded7a52198832d5f293d3f84abbfabf27556576397730c01781932d46ce00183",
+    "width": 112
+  },
+  "original_corners": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      111.0,
+      0.0
+    ],
+    [
+      111.0,
+      55.0
+    ],
+    [
+      0.0,
+      55.0
+    ]
+  ],
+  "rectification": {
+    "corner_reprojection_rmse_pixels": 2.356356309483919e-06,
+    "fill_value": 255,
+    "height": 56,
+    "homography": [
+      [
+        1.1833898543794084,
+        -0.027451681050129097,
+        -7.730392003820189
+      ],
+      [
+        0.04126985557659442,
+        1.1938244211866726,
+        -6.84089154836954
+      ],
+      [
+        0.00016605386493424076,
+        0.0007154615854674137,
+        1.0
+      ]
+    ],
+    "interpolation": "linear",
+    "pixel_sha256": "2c8d2add06bb6fb5799a923d0cc14e80bc4136386980fcff3d4c0b050052cb0c",
+    "width": 112
+  },
+  "sample_id": "synthetic-dm-002-perspective-skew",
+  "scenario": "perspective",
+  "source_fixture": "synthetic-dm-002",
+  "source_height": 56,
+  "source_pixel_sha256": "9f91c17e6a04b962e3ae6376db3f8fa9efb79c902c8047d93ba7fb9b6e78601a",
+  "source_width": 112,
+  "transform": {
+    "perspective": {
+      "canvas_offset": [
+        0.0,
+        0.0
+      ],
+      "destination_corners": [
+        [
+          6.66,
+          5.5
+        ],
+        [
+          102.12,
+          2.2
+        ],
+        [
+          106.56,
+          50.6
+        ],
+        [
+          7.7700000000000005,
+          53.35
+        ]
+      ],
+      "fill_value": 255,
+      "homography": [
+        [
+          0.8478145980466071,
+          0.015503923056979846,
+          6.659999847412109
+        ],
+        [
+          -0.029992243424309464,
+          0.837880817706588,
+          5.5
+        ],
+        [
+          -0.00011932459592738411,
+          -0.0006020460084378505,
+          1.0
+        ]
+      ],
+      "interpolation": "linear",
+      "normalized_displacements": {
+        "bottom_left": [
+          0.07,
+          -0.03
+        ],
+        "bottom_right": [
+          -0.04,
+          -0.08
+        ],
+        "top_left": [
+          0.06,
+          0.1
+        ],
+        "top_right": [
+          -0.08,
+          0.04
+        ]
+      },
+      "output_height": 56,
+      "output_width": 112,
+      "source_corners": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          111.0,
+          0.0
+        ],
+        [
+          111.0,
+          55.0
+        ],
+        [
+          0.0,
+          55.0
+        ]
+      ]
+    }
+  },
+  "transformed_corners": [
+    [
+      6.66,
+      5.5
+    ],
+    [
+      102.12,
+      2.2
+    ],
+    [
+      106.56,
+      50.6
+    ],
+    [
+      7.7700000000000005,
+      53.35
+    ]
+  ]
+}

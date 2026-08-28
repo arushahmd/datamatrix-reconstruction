@@ -1,0 +1,106 @@
+{
+  "distorted": {
+    "fill_value": 255,
+    "height": 120,
+    "interpolation": "linear",
+    "pixel_sha256": "2edb51f42f05d09e82b7fa08cacaf20c570aa3d4c6bb1b69d23338d5de7b98b2",
+    "width": 120
+  },
+  "original_corners": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      111.0,
+      0.0
+    ],
+    [
+      111.0,
+      55.0
+    ],
+    [
+      0.0,
+      55.0
+    ]
+  ],
+  "rectification": {
+    "corner_reprojection_rmse_pixels": 2.2201219751609307e-06,
+    "fill_value": 255,
+    "height": 56,
+    "homography": [
+      [
+        0.7071068365055507,
+        -0.7071067953241608,
+        55.499999999999865
+      ],
+      [
+        0.7071067740207467,
+        0.7071067740207464,
+        -56.64570529836216
+      ],
+      [
+        3.7100349104838856e-10,
+        3.7100348775646635e-10,
+        1.0
+      ]
+    ],
+    "interpolation": "linear",
+    "pixel_sha256": "ac09efa35a7e69fb73c28b6334179bc54c41e2f5c4e6f78d19f1d9ab534b759d",
+    "width": 112
+  },
+  "sample_id": "synthetic-dm-001-rotation-45",
+  "scenario": "rotation",
+  "source_fixture": "synthetic-dm-001",
+  "source_height": 56,
+  "source_pixel_sha256": "de29adbc2d3078cd82992b520bdce92177e59a916970036215b73fd33a6ca6df",
+  "source_width": 112,
+  "transform": {
+    "rotation": {
+      "angle_degrees": 45.0,
+      "canvas_offset": [
+        4.0,
+        32.0
+      ],
+      "center": [
+        55.5,
+        27.5
+      ],
+      "expand_canvas": true,
+      "fill_value": 255,
+      "interpolation": "linear",
+      "matrix": [
+        [
+          0.7071067811865476,
+          0.7071067811865476,
+          0.8101371615165505
+        ],
+        [
+          -0.7071067811865476,
+          0.7071067811865476,
+          79.29898987322333
+        ]
+      ],
+      "output_height": 120,
+      "output_width": 120
+    }
+  },
+  "transformed_corners": [
+    [
+      0.8101371615165505,
+      79.29898987322333
+    ],
+    [
+      79.29898987322333,
+      0.8101371615165505
+    ],
+    [
+      118.18986283848345,
+      39.701010126776666
+    ],
+    [
+      39.701010126776666,
+      118.18986283848345
+    ]
+  ]
+}

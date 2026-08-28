@@ -2,16 +2,16 @@
 
 `datamatrix-reconstruction` is a classical computer-vision project for developing and evaluating techniques that reconstruct degraded DataMatrix symbols using reproducible synthetic inputs.
 
-This is a fresh, self-contained implementation inspired by earlier professional computer-vision experimentation. Proprietary datasets, models, images, coordinates, and internal assets are not included.
+This self-contained implementation is informed by earlier professional computer-vision experimentation with degraded DataMatrix imagery; proprietary datasets, coordinates, models, and imagery are intentionally excluded.
 
-The repository is being developed incrementally. It does not yet implement geometric rectification, reconstruction, or evaluation algorithms.
+The repository is being developed incrementally. It does not yet implement automatic symbol localization, corner detection, grid inference, reconstruction, or recovery evaluation.
 
 ## Implemented
 
 - Foundational immutable geometry and image-shape data types
 - Standards-compliant synthetic DataMatrix fixture generation
 - Clean-symbol round-trip validation using ZXing-C++
-- Deterministic controlled degradation utilities:
+- Deterministic controlled photometric degradation utilities:
   - Gaussian blur
   - Additive Gaussian noise
   - Contrast reduction
@@ -22,8 +22,14 @@ The repository is being developed incrementally. It does not yet implement geome
   - Median denoising
   - Otsu and adaptive Gaussian thresholding
   - Explicit or border-based automatic polarity normalization
+- Controlled geometric distortions:
+  - Arbitrary-angle rotation with optional canvas expansion
+  - Bounded normalized perspective displacement
+- Known-corner perspective rectification using synthetic ground truth
 
 The default preprocessing pipeline uses CLAHE with clip limit 2.0 and an 8×8 tile grid, a 3×3 median filter, Otsu thresholding, and automatic polarity normalization. Automatic polarity treats the majority of border pixels as background; this simple quiet-zone assumption may be wrong for tightly cropped symbols.
+
+Geometry examples use explicit synthetic transforms and supplied ground-truth corners. Automatic DataMatrix localization and automatic corner discovery are not implemented.
 
 [ZXing-C++](https://github.com/zxing-cpp/zxing-cpp) is used only as an external standards implementation for fixture generation and validation. DataMatrix encoding and decoding are not presented as original work, and no third-party source code is vendored here.
 
@@ -44,10 +50,11 @@ Development is proceeding through the following stages:
 
 ```text
 synthetic symbol generation [implemented]
-→ controlled degradation [implemented]
+→ controlled photometric degradation [implemented]
 → preprocessing [implemented]
-→ geometric rectification [planned]
-→ grid inference [planned]
+→ controlled geometric distortion [implemented]
+→ known-corner rectification [implemented]
+→ automatic localization and grid inference [planned]
 → module reconstruction [planned]
 → optional standard decoder integration [planned]
 → quantitative evaluation [planned]
@@ -56,17 +63,17 @@ synthetic symbol generation [implemented]
 ```text
 clean synthetic symbol
         ↓
-controlled degradation
+photometric + geometric degradation
         ↓
 preprocessing
         ↓
-[planned] geometric rectification
+known-corner geometric rectification
         ↓
-[planned] grid inference
+[planned] automatic localization / grid inference
         ↓
-[planned] reconstruction
+[planned] module reconstruction
         ↓
-[planned] evaluation
+[planned] quantitative recovery evaluation
 ```
 
-Controlled synthetic degradations are test fixtures and are not claimed to reproduce the full distribution of real industrial imaging failures. Preprocessing output is not evidence that a symbol has been successfully reconstructed or decoded. Geometry, grid inference, reconstruction, and evaluation remain planned and are not implemented.
+Controlled synthetic degradations are test fixtures and are not claimed to reproduce the full distribution of real industrial imaging failures. Known-ground-truth rectification validates geometry code only; it is not evidence that a symbol has been automatically localized, reconstructed, or decoded. Automatic localization, grid inference, module reconstruction, and recovery evaluation remain planned.
