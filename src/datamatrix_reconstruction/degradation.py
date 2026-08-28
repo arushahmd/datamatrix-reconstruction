@@ -17,9 +17,9 @@ import cv2
 import numpy as np
 import numpy.typing as npt
 
+from ._images import ImageArray, validated_grayscale_copy
 from .types import BoundingBox
 
-ImageArray: TypeAlias = npt.NDArray[np.uint8]
 OperationName: TypeAlias = Literal[
     "contrast",
     "brightness",
@@ -229,18 +229,6 @@ class DegradationResult:
         return pixels.reshape((self.height, self.width))
 
 
-def _validated_copy(image: ImageArray) -> ImageArray:
-    if not isinstance(image, np.ndarray):
-        raise TypeError("image must be a NumPy ndarray")
-    if image.ndim != 2:
-        raise ValueError("image must be two-dimensional grayscale data")
-    if image.shape[0] <= 0 or image.shape[1] <= 0:
-        raise ValueError("image dimensions must be positive")
-    if image.dtype != np.uint8:
-        raise TypeError("image dtype must be uint8")
-    return np.array(image, dtype=np.uint8, copy=True, order="C")
-
-
 def _rounded_uint8(values: npt.NDArray[np.float64]) -> ImageArray:
     return np.clip(np.rint(values), 0, 255).astype(np.uint8)
 
@@ -259,7 +247,7 @@ def apply_gaussian_blur(
 
     A sigma of zero asks OpenCV to derive sigma from the kernel size.
     """
-    source = _validated_copy(image)
+    source = validated_grayscale_copy(image)
     config = GaussianBlurConfig(kernel_size=kernel_size, sigma=sigma)
     blurred = cv2.GaussianBlur(
         source,
@@ -299,7 +287,7 @@ def apply_gaussian_noise(
     seed: int | None = None,
 ) -> ImageArray:
     """Add Gaussian noise from an isolated PCG64 generator and clip to uint8."""
-    source = _validated_copy(image)
+    source = validated_grayscale_copy(image)
     config = GaussianNoiseConfig(
         standard_deviation=standard_deviation,
         mean=mean,
@@ -316,7 +304,7 @@ def adjust_contrast(
     midpoint: float = 127.5,
 ) -> ImageArray:
     """Apply ``midpoint + factor * (pixel - midpoint)`` with clipping."""
-    source = _validated_copy(image)
+    source = validated_grayscale_copy(image)
     config = ContrastConfig(factor=factor, midpoint=midpoint)
     adjusted = config.midpoint + config.factor * (
         source.astype(np.float64) - config.midpoint
@@ -330,7 +318,7 @@ def adjust_brightness(
     shift: float,
 ) -> ImageArray:
     """Add a signed shift, round to the nearest integer, and clip to uint8."""
-    source = _validated_copy(image)
+    source = validated_grayscale_copy(image)
     config = BrightnessConfig(shift=shift)
     return _rounded_uint8(source.astype(np.float64) + config.shift)
 
@@ -357,7 +345,7 @@ def apply_occlusion(
     fill_value: int = 255,
 ) -> ImageArray:
     """Fill rectangular regions; the default fill is white (255)."""
-    output = _validated_copy(image)
+    output = validated_grayscale_copy(image)
     normalized_boxes = _normalize_boxes(boxes)
     _validate_fill_value(fill_value)
     height, width = output.shape
@@ -383,7 +371,7 @@ def apply_degradations(
     seed: int | None = None,
 ) -> DegradationResult:
     """Apply configured operations in ``OPERATION_ORDER`` and record metadata."""
-    current = _validated_copy(image)
+    current = validated_grayscale_copy(image)
     if not isinstance(config, DegradationConfig):
         raise TypeError("config must be a DegradationConfig")
     normalized_seed = _validate_seed(seed)

@@ -1,0 +1,61 @@
+{
+  "binary_pixel_sha256": "0353b6819d9363512359e6451e13530522844a85c8b69f294d86bfd62f26e692",
+  "configuration": {
+    "clahe": {
+      "clip_limit": 2.0,
+      "tile_grid_size": [
+        8,
+        8
+      ]
+    },
+    "median_denoise": {
+      "kernel_size": 3
+    },
+    "polarity": "auto",
+    "threshold": {
+      "method": "otsu"
+    }
+  },
+  "enhanced_pixel_sha256": "d235b01b0d79a7ff60fe344240943dcc88b5f157e9f48e081e8c872411c9d0f6",
+  "height": 56,
+  "operations": [
+    {
+      "name": "clahe",
+      "parameters": {
+        "clip_limit": 2.0,
+        "tile_grid_size": [
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "name": "median_denoise",
+      "parameters": {
+        "kernel_size": 3
+      }
+    },
+    {
+      "name": "threshold",
+      "parameters": {
+        "method": "otsu",
+        "selected_threshold": 134.0
+      }
+    },
+    {
+      "name": "polarity_normalization",
+      "parameters": {
+        "auto_rule": "border_majority",
+        "requested": "auto",
+        "resolved": "dark_on_light"
+      }
+    }
+  ],
+  "requested_polarity": "auto",
+  "resolved_polarity": "dark_on_light",
+  "selected_threshold": 134.0,
+  "source_degraded_fixture": "synthetic-dm-002-controlled",
+  "source_pixel_sha256": "c6ab0c32deddf664a9fdc929effc258d3c34541c1a3555e10b2255725ee93e29",
+  "threshold_method": "otsu",
+  "width": 112
+}

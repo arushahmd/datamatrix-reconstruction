@@ -1,0 +1,61 @@
+{
+  "binary_pixel_sha256": "b7c27d888d6770f7a1f1777336bc657508ab136e23397abe3b29034aa72c3f68",
+  "configuration": {
+    "clahe": {
+      "clip_limit": 2.0,
+      "tile_grid_size": [
+        8,
+        8
+      ]
+    },
+    "median_denoise": {
+      "kernel_size": 3
+    },
+    "polarity": "auto",
+    "threshold": {
+      "method": "otsu"
+    }
+  },
+  "enhanced_pixel_sha256": "af4a42aaed46777e61a1f5bbc54198d096b19ec10d233ce1a4281bd1632fb589",
+  "height": 80,
+  "operations": [
+    {
+      "name": "clahe",
+      "parameters": {
+        "clip_limit": 2.0,
+        "tile_grid_size": [
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "name": "median_denoise",
+      "parameters": {
+        "kernel_size": 3
+      }
+    },
+    {
+      "name": "threshold",
+      "parameters": {
+        "method": "otsu",
+        "selected_threshold": 130.0
+      }
+    },
+    {
+      "name": "polarity_normalization",
+      "parameters": {
+        "auto_rule": "border_majority",
+        "requested": "auto",
+        "resolved": "dark_on_light"
+      }
+    }
+  ],
+  "requested_polarity": "auto",
+  "resolved_polarity": "dark_on_light",
+  "selected_threshold": 130.0,
+  "source_degraded_fixture": "portfolio-fixture-003-controlled",
+  "source_pixel_sha256": "96ad90042e5881750988d6ff6780d6a3864a037d4079f75a54ef26523b99be98",
+  "threshold_method": "otsu",
+  "width": 80
+}
