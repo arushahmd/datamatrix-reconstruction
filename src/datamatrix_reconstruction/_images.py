@@ -21,3 +21,11 @@ def validated_grayscale_copy(image: ImageArray) -> ImageArray:
     if image.dtype != np.uint8:
         raise TypeError("image dtype must be uint8")
     return np.array(image, dtype=np.uint8, copy=True, order="C")
+
+
+def validated_binary_copy(image: ImageArray) -> ImageArray:
+    """Validate canonical black/white pixels and return an independent copy."""
+    binary = validated_grayscale_copy(image)
+    if not np.logical_or(binary == 0, binary == 255).all():
+        raise ValueError("binary image must contain only 0 and 255")
+    return binary

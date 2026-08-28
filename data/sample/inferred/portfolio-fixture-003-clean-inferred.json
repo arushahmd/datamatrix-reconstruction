@@ -1,0 +1,109 @@
+{
+  "candidate_margin": 0.04416190087145966,
+  "candidate_score": 0.9999999999999999,
+  "candidates_evaluated": 596,
+  "finder_pattern": {
+    "alternating_right": 1.0,
+    "alternating_top": 1.0,
+    "overall": 1.0,
+    "solid_bottom": 1.0,
+    "solid_left": 1.0
+  },
+  "grid_shape": {
+    "columns": 18,
+    "rows": 18
+  },
+  "input": {
+    "base_pixel_sha256": "8ca8634ff79e45c21902c197bf44abe0844d14827f636867de097a33e884c648",
+    "category": "clean",
+    "clockwise_rotation_degrees": 0,
+    "fixture": "portfolio-fixture-003",
+    "inference_pixel_sha256": "8ca8634ff79e45c21902c197bf44abe0844d14827f636867de097a33e884c648",
+    "selected_threshold": null
+  },
+  "logical_grid_sha256": "9c4a314748f6a45287ba757bebe27879a37f647814e5ed634283f1c2082a0a2c",
+  "mean_sampling_confidence": 1.0,
+  "module_error_rate": 0.0,
+  "orientation_degrees": 0,
+  "orientation_scores": [
+    {
+      "orientation_degrees": 0,
+      "score": 0.9999999999999999
+    },
+    {
+      "orientation_degrees": 90,
+      "score": 0.7374999999999999
+    },
+    {
+      "orientation_degrees": 180,
+      "score": 0.5678749999999999
+    },
+    {
+      "orientation_degrees": 270,
+      "score": 0.7374999999999999
+    }
+  ],
+  "output": {
+    "height": 144,
+    "pixel_sha256": "3b84417347cd1e22ff1112033bc8ddd638fac0db03326b7557882e19041c14b0",
+    "pixels_per_module": 8,
+    "png_sha256": "ba79c3d0091f447292f57eb2e1d36dbb1105ff3a98879ee4085a24509e911b3f",
+    "width": 144
+  },
+  "reference": {
+    "grid_shape": {
+      "columns": 18,
+      "rows": 18
+    },
+    "logical_grid_sha256": "9c4a314748f6a45287ba757bebe27879a37f647814e5ed634283f1c2082a0a2c"
+  },
+  "reported_candidates": [
+    {
+      "finder_score": 1.0,
+      "grid_shape": {
+        "columns": 18,
+        "rows": 18
+      },
+      "mean_sampling_confidence": 1.0,
+      "orientation_degrees": 0,
+      "pitch_consistency": 1.0,
+      "score": 0.9999999999999999
+    },
+    {
+      "finder_score": 0.984375,
+      "grid_shape": {
+        "columns": 17,
+        "rows": 18
+      },
+      "mean_sampling_confidence": 0.8616557734204794,
+      "orientation_degrees": 0,
+      "pitch_consistency": 0.9444444444444444,
+      "score": 0.9558380991285402
+    },
+    {
+      "finder_score": 0.984375,
+      "grid_shape": {
+        "columns": 18,
+        "rows": 17
+      },
+      "mean_sampling_confidence": 0.835511982570806,
+      "orientation_degrees": 0,
+      "pitch_consistency": 0.9444444444444444,
+      "score": 0.9506093409586056
+    }
+  ],
+  "sample_id": "portfolio-fixture-003-clean-inferred",
+  "sampling": {
+    "central_fraction": 0.65,
+    "dark_threshold": 0.5
+  },
+  "second_best_score": 0.9558380991285402,
+  "source_fixture": "portfolio-fixture-003",
+  "source_pixel_sha256": "8ca8634ff79e45c21902c197bf44abe0844d14827f636867de097a33e884c648",
+  "symbol_extent": {
+    "bottom": 76,
+    "left": 4,
+    "right": 76,
+    "top": 4
+  }
+}

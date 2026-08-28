@@ -17,7 +17,7 @@ from typing import Self, TypeAlias
 import numpy as np
 import numpy.typing as npt
 
-from ._images import ImageArray, validated_grayscale_copy
+from ._images import ImageArray, validated_binary_copy, validated_grayscale_copy
 
 LogicalArray: TypeAlias = npt.NDArray[np.bool_]
 FractionArray: TypeAlias = npt.NDArray[np.float64]
@@ -334,13 +334,6 @@ class GridReconstructionResult:
         )
 
 
-def _validated_binary_copy(image: ImageArray) -> ImageArray:
-    binary = validated_grayscale_copy(image)
-    if not np.logical_or(binary == 0, binary == 255).all():
-        raise ValueError("binary image must contain only 0 and 255")
-    return binary
-
-
 def cell_boundaries(extent_pixels: int, cell_count: int) -> tuple[float, ...]:
     """Return exact normalized pixel boundaries ``i * extent / cell_count``."""
     extent = _positive_integer("extent_pixels", extent_pixels)
@@ -420,7 +413,7 @@ def sample_module_grid(
     half-open interval. A cell is dark when its black fraction is greater than
     or equal to the configured threshold.
     """
-    binary = _validated_binary_copy(binary_mask)
+    binary = validated_binary_copy(binary_mask)
     if not isinstance(grid_shape, GridShape):
         raise TypeError("grid_shape must be a GridShape")
     if not isinstance(config, GridSamplingConfig):
