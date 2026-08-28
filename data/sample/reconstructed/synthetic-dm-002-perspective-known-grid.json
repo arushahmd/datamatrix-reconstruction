@@ -1,0 +1,40 @@
+{
+  "grid": {
+    "columns": 28,
+    "includes_generator_quiet_zone": true,
+    "reference_scale": 4,
+    "rows": 14,
+    "scope": "full_raster"
+  },
+  "input": {
+    "category": "geometric",
+    "fixture": "synthetic-dm-002-perspective-skew-rectified",
+    "pixel_sha256": "2c8d2add06bb6fb5799a923d0cc14e80bc4136386980fcff3d4c0b050052cb0c"
+  },
+  "logical_grid_sha256": "17404e9ada59f16338c6f265d79930e9fb989f9c5ac37f9dc0c05ed371de21e8",
+  "mean_sampling_confidence": 1.0,
+  "module_error_rate": 0.0,
+  "preprocessing": {
+    "binary_pixel_sha256": "9f91c17e6a04b962e3ae6376db3f8fa9efb79c902c8047d93ba7fb9b6e78601a",
+    "method": "otsu",
+    "requested_polarity": "dark_on_light",
+    "resolved_polarity": "dark_on_light",
+    "selected_threshold": 127.0
+  },
+  "reconstructed": {
+    "height": 56,
+    "padding_cells": 0,
+    "pixel_sha256": "9f91c17e6a04b962e3ae6376db3f8fa9efb79c902c8047d93ba7fb9b6e78601a",
+    "pixels_per_cell": 4,
+    "png_sha256": "83b345da453797129eee4d262609b13086b64ab6e649b3063979541ebc93e707",
+    "width": 112
+  },
+  "reference_logical_grid_sha256": "17404e9ada59f16338c6f265d79930e9fb989f9c5ac37f9dc0c05ed371de21e8",
+  "sample_id": "synthetic-dm-002-perspective-known-grid",
+  "sampling": {
+    "central_fraction": 0.65,
+    "dark_threshold": 0.5
+  },
+  "source_fixture": "synthetic-dm-002",
+  "source_pixel_sha256": "9f91c17e6a04b962e3ae6376db3f8fa9efb79c902c8047d93ba7fb9b6e78601a"
+}

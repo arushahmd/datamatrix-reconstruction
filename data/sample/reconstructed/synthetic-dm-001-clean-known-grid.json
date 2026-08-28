@@ -1,0 +1,40 @@
+{
+  "grid": {
+    "columns": 28,
+    "includes_generator_quiet_zone": true,
+    "reference_scale": 4,
+    "rows": 14,
+    "scope": "full_raster"
+  },
+  "input": {
+    "category": "clean",
+    "fixture": "synthetic-dm-001",
+    "pixel_sha256": "de29adbc2d3078cd82992b520bdce92177e59a916970036215b73fd33a6ca6df"
+  },
+  "logical_grid_sha256": "60261d7416791bb44d2f8367d01cd1f7ae7396bd73f0a0a76df53e511ac9fba5",
+  "mean_sampling_confidence": 1.0,
+  "module_error_rate": 0.0,
+  "preprocessing": {
+    "binary_pixel_sha256": "de29adbc2d3078cd82992b520bdce92177e59a916970036215b73fd33a6ca6df",
+    "method": "none_binary",
+    "requested_polarity": "already_canonical",
+    "resolved_polarity": "dark_on_light",
+    "selected_threshold": null
+  },
+  "reconstructed": {
+    "height": 56,
+    "padding_cells": 0,
+    "pixel_sha256": "de29adbc2d3078cd82992b520bdce92177e59a916970036215b73fd33a6ca6df",
+    "pixels_per_cell": 4,
+    "png_sha256": "45ad1435c3cb7f8d5cb698de8e32d250a335cebed9ffba93e55f4063489552b1",
+    "width": 112
+  },
+  "reference_logical_grid_sha256": "60261d7416791bb44d2f8367d01cd1f7ae7396bd73f0a0a76df53e511ac9fba5",
+  "sample_id": "synthetic-dm-001-clean-known-grid",
+  "sampling": {
+    "central_fraction": 0.65,
+    "dark_threshold": 0.5
+  },
+  "source_fixture": "synthetic-dm-001",
+  "source_pixel_sha256": "de29adbc2d3078cd82992b520bdce92177e59a916970036215b73fd33a6ca6df"
+}

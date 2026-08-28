@@ -161,7 +161,12 @@ def test_committed_sample_matches_fresh_generation(stem: str) -> None:
         add_quiet_zone=committed_metadata["quiet_zone"],
     )
 
-    assert asdict(generated.metadata) == committed_metadata
+    generated_metadata = asdict(generated.metadata)
+    generated_version = generated_metadata.pop("generator_version")
+    committed_version = committed_metadata.pop("generator_version")
+    assert generated_metadata == committed_metadata
+    assert isinstance(generated_version, str) and generated_version
+    assert isinstance(committed_version, str) and committed_version
     with Image.open(png_path) as image:
         committed_pixels = np.asarray(image, dtype=np.uint8)
         assert image.mode == "L"
