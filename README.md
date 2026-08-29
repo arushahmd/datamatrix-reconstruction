@@ -1,154 +1,42 @@
 # datamatrix-reconstruction
 
-`datamatrix-reconstruction` is a reproducible classical-computer-vision pipeline
-for reconstructing degraded DataMatrix symbols under controlled synthetic
-conditions. It supports photometric preprocessing, known-corner geometric
-rectification, automatic orientation/grid inference from finder-pattern
-structure, square-module reconstruction, and optional independent decoder
-validation.
+`datamatrix-reconstruction` is a reproducible classical computer-vision
+pipeline for reconstructing degraded DataMatrix symbols under controlled
+synthetic conditions.
+
+It combines preprocessing, known-corner geometric rectification, automatic
+orientation and module-grid inference from DataMatrix finder structure, module
+sampling, square-cell reconstruction, and optional ZXing-C++ decoding.
 
 ![Synthetic DataMatrix recovery pipeline](docs/pipeline-overview.png)
 
-The project uses public synthetic symbols only. It does not claim
-arbitrary-photograph recovery, symbol detection, automatic corner detection,
-industrial performance, or production readiness.
+## What it does
 
-## Architecture
+Given one approximately rectified grayscale DataMatrix symbol with surrounding
+light background, the pipeline automatically:
 
-```text
-standards-backed synthetic DataMatrix
-        ↓
-controlled corruption
-        ↓
-known-corner rectification (geometric cases only)
-        ↓
-photometric preprocessing
-        ↓
-automatic symbol extent + orientation + grid inference
-        ↓
-finder-pattern validation and ambiguity rejection
-        ↓
-module sampling
-        ↓
-square-module reconstruction
-        ↓
-optional independent ZXing-C++ decode validation
-```
+- enhances and binarizes the image;
+- estimates the symbol extent and quarter-turn orientation;
+- infers the module-grid shape from finder-pattern and sampling evidence;
+- rejects weak or ambiguous candidates instead of guessing; and
+- samples and renders a clean square-module reconstruction.
 
-Automatic stages are photometric preprocessing, symbol-extent inference on one
-roughly rectified input, quarter-turn orientation inference, grid-shape
-inference, finder-pattern validation, module sampling, and reconstruction.
+For perspective-distorted inputs, a separate API first rectifies a region from
+four corners supplied by the caller. The project does not locate symbols or
+corners in arbitrary scenes.
 
-For geometric scenarios, the caller must provide four corners of the region
-containing the symbol and its quiet zone. The pipeline performs perspective
-rectification from those points; it does not discover the points or localize a
-symbol in an arbitrary scene.
+## Results
 
-All core image results use immutable metadata and read-only NumPy views. A
-recovery result retains preprocessing hashes and threshold metadata,
-rectification metadata where applicable, the inferred extent/orientation/grid,
-finder score components, candidate score and margin, sampling confidence, the
-logical module hash, the reconstructed image hash, and optional stage-specific
-decode results.
+The committed benchmark contains **35 deterministic synthetic cases across
+seven categories**.
 
-## Installation and CLI
-
-Python 3.11 or later is required.
-
-```shell
-python -m pip install --editable .
-
-# Optional independent decoder validation
-python -m pip install --editable ".[decode]"
-
-# Development, benchmark generation, and synthetic fixtures
-python -m pip install --editable ".[dev,synthetic]"
-```
-
-The CLI accepts one approximately rectified grayscale DataMatrix symbol. It is
-not an arbitrary-image detector.
-
-```shell
-datamatrix-reconstruct recover input.png --output reconstructed.png
-
-datamatrix-reconstruct recover input.png --output reconstructed.png --decode --metadata-output recovery.json
-```
-
-Known-corner geometry is intentionally Python-API-only:
-
-```python
-from datamatrix_reconstruction import recover_with_known_corners
-
-result = recover_with_known_corners(
-    distorted_grayscale,
-    caller_supplied_corners,
-    desired_rectified_shape,
-)
-```
-
-Ordinary invalid input and inference rejection produce a concise error and
-nonzero exit code rather than a traceback.
-
-## Independent decode validation
-
-[ZXing-C++](https://github.com/zxing-cpp/zxing-cpp) is an optional external
-standards decoder. No barcode-decoder implementation or third-party decoder
-source is copied into this repository. A decode result distinguishes an exact
-text result from a clean no-result outcome; benchmark success uses expected
-payload exact match, not merely decoder detection.
-
-The inferred grid contains symbol modules only. For reconstructed-stage decode
-validation, the renderer adds one light module around all four sides. This is
-decoder-only padding and is not included in the inferred grid or Module Error
-Rate. The rule follows the
-[GS1 DataMatrix guideline](https://ref.gs1.org/guidelines/datamatrix/), which
-requires a quiet zone at least one module wide, and matches ZXing-C++'s standard
-quiet-zone rendering behavior.
-
-The benchmark records these exact pipeline stages:
-
-- `input`: the corrupted input, before any recovery operation
-- `preprocessed`: the binary preprocessing result (after caller-supplied-corner
-  rectification in geometric cases)
-- `reconstructed`: square symbol modules rendered with one decoder-only light
-  padding module
-
-## Frozen synthetic benchmark
-
-The benchmark design was frozen before aggregate results were inspected. It has
-35 cases, five in each of seven categories, using eight neutral payloads
-(`BENCH-DM-001` through `BENCH-DM-008`) and fixed seeds 8101–8135. Payloads,
-seeds, and configurations differ from the development/sample fixtures.
-
-The frozen categories are clean control, mild/moderate/severe photometric
-corruption, controlled occlusion, geometry (rotation, perspective, and their
-combination), and combined photometric/geometric corruption. Geometric cases
-use synthetic ground-truth corners because those points are known by
-construction. The Phase 7 inference and sampling thresholds were used unchanged
-after the benchmark was frozen.
-
-Regenerate the compact logical artifacts offline with:
-
-```shell
-python scripts/run_benchmark.py
-```
-
-The script makes no network calls, writes no timing or machine information, and
-does not retain bulk generated images. It produces:
-
-- `benchmark/benchmark_config.json`
-- `benchmark/benchmark_results.json`
-- `benchmark/benchmark_summary.json`
-
-Development fixtures were used for engineering and debugging. The frozen
-benchmark fixtures were reserved for final evaluation; no category was removed
-and no failing case was replaced after results were observed.
-
-## Benchmark results
-
-These are synthetic evaluation results, not industrial or production metrics.
-No proprietary data was used. Geometry and combined rows use caller-provided
-known corners.
+- Inference accepted: **34/35 (97.14%)**
+- Grid-shape exact among accepted cases: **34/34 (100%)**
+- Incorrect accepted shapes or orientations: **0**
+- Module Error Rate (34 shape-exact cases): **0.287% mean, 0% median**
+- Exact input decode success: **28/35 (80.00%)**
+- Exact preprocessed decode success: **32/35 (91.43%)**
+- Exact reconstructed decode success: **33/35 (94.29%)**
 
 | Category | Cases | Accepted | Grid exact | Orientation exact | Mean MER | Median MER | Input decode | Preprocessed decode | Reconstructed decode |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -161,42 +49,195 @@ known corners.
 | Combined | 5 | 5/5 | 5/5 | 5/5 | 0.00% | 0.00% | 3/5 | 5/5 | 5/5 |
 | **Overall** | **35** | **34/35** | **34/35** | **34/35** | **0.29%** | **0.00%** | **28/35** | **32/35** | **33/35** |
 
-Grid-shape exact match was 34/35 over all cases and 34/34 over accepted cases.
-Orientation exact match was 34/35; all cases have meaningful canonical
-orientation ground truth after any supplied-corner rectification. Module Error
-Rate is calculated over actual symbol cells only and only for the 34 accepted,
-shape-exact predictions: mean 0.287%, median 0%, maximum 5.078%.
+Module Error Rate excludes the rejected case and is evaluated over actual symbol
+cells, not decoder-only padding. The maximum MER was 5.078%.
 
-There were no wrongly accepted grid-shape or orientation predictions. Terminal
-statuses were 30 `SUCCESS`, four `MODULE_ERRORS`, and one
-`GRID_INFERENCE_REJECTED`. All four module-error cases were occlusions. The
-rejected occlusion damaged finder evidence enough that the best-candidate margin
-was below the existing acceptance threshold; the pipeline preserved the
-rejection instead of guessing.
+Occlusion is the principal v1 failure mode because it physically removes
+encoded information. It produced one inference rejection, four accepted cases
+with module errors, and one case where preprocessing/reconstruction hurt decoder
+behavior. These outcomes remain in the committed results.
 
-Reconstruction improved overall exact decoder validation from 28/35 at input to
-33/35, a gain of five cases, and from 32/35 after preprocessing to 33/35. The
-gain was concentrated in severe photometric and combined corruption. It was not
-uniform: one occlusion decoded at input but failed after preprocessing and
-reconstruction. The benchmark therefore supports an overall decoder benefit,
-not a claim that reconstruction always helps. Thirty of 34 accepted grids had
-zero module errors; the benchmark does not define a separate pre-reconstruction
-module-classification baseline, so it does not claim a module-level improvement
-delta.
+On this committed synthetic benchmark, exact ZXing-C++ payload recovery
+increased from 28/35 on benchmark inputs to 33/35 after reconstruction. The
+geometric cases use known corners, arbitrary-scene localization is not
+implemented, and these figures are not real-world or industrial performance
+claims.
 
-## Reproducible visual
+## Pipeline
 
-The overview image is generated entirely from the fixed public payload
-`PIPELINE-VISUAL-001`, a fixed photometric seed, a controlled rotation, supplied
-synthetic corners, and the public recovery API:
+```text
+grayscale input
+      ↓
+known-corner rectification (geometric inputs only)
+      ↓
+photometric preprocessing
+      ↓
+automatic extent + orientation + grid-shape inference
+      ↓
+finder-pattern validation and ambiguity rejection
+      ↓
+central-cell module sampling
+      ↓
+square-module reconstruction
+      ↓
+optional independent ZXing-C++ validation
+```
+
+| Automatic | Provided for geometric cases | Not implemented |
+|---|---|---|
+| Photometric preprocessing | Four region corners for homography | Arbitrary-scene localization |
+| Symbol-extent inference | Desired rectified output shape | Automatic corner detection |
+| Orientation and grid-shape inference |  | Learned object detection |
+| Finder validation, sampling, reconstruction |  |  |
+
+Recovery results retain preprocessing and rectification metadata, image hashes,
+the inferred extent/orientation/grid, finder-score components, candidate score
+and margin, sampling confidence, the logical module hash, and optional
+stage-specific decode outcomes. Array views exposed by core result objects are
+read-only.
+
+## Quick start
+
+Python 3.11 or later is required.
+
+```shell
+# Core pipeline and CLI
+python -m pip install --editable .
+
+# Optional independent ZXing-C++ validation
+python -m pip install --editable ".[decode]"
+
+# Development tools and synthetic benchmark dependencies
+python -m pip install --editable ".[dev,synthetic]"
+```
+
+The CLI expects one approximately rectified symbol; it is not a detector for
+arbitrary photographs.
+
+```shell
+datamatrix-reconstruct recover input.png --output reconstructed.png
+
+datamatrix-reconstruct recover input.png \
+  --output reconstructed.png \
+  --decode \
+  --metadata-output recovery.json
+```
+
+Invalid input and inference rejection produce a concise error and nonzero exit
+code rather than a traceback. Known-corner geometry is Python-API-only.
+
+## Python API
+
+```python
+import cv2
+
+from datamatrix_reconstruction import recover_rectified
+
+image = cv2.imread("input.png", cv2.IMREAD_GRAYSCALE)
+if image is None:
+    raise FileNotFoundError("input.png")
+
+result = recover_rectified(image)
+if not cv2.imwrite("reconstructed.png", result.reconstructed_image):
+    raise OSError("could not write reconstructed.png")
+
+print(result.inference.grid_shape)
+```
+
+## Benchmark
+
+The benchmark uses synthetic DataMatrix symbols, frozen configurations and
+seeds, and no network access. Expected grid, orientation, and reference modules
+are not supplied to runtime inference. Development fixtures and benchmark
+fixtures use different payloads, seeds, and configurations.
+
+```shell
+python scripts/run_benchmark.py
+```
+
+Compact machine-readable artifacts are committed:
+
+- [Frozen configuration](benchmark/benchmark_config.json)
+- [Per-case results](benchmark/benchmark_results.json)
+- [Aggregate summary](benchmark/benchmark_summary.json)
+
+The full benchmark is not repeated in CI. A deterministic integration smoke
+test covers orchestration and output stability.
+
+The pipeline visual can also be regenerated from public synthetic inputs:
 
 ```shell
 python scripts/generate_pipeline_visual.py
 ```
 
-No historical, stock, proprietary, Drive, or Notion imagery is used.
+## Project structure
 
-## Development and CI
+```text
+src/datamatrix_reconstruction/
+  synthetic.py       standards-backed fixture generation
+  degradation.py     deterministic corruption
+  preprocessing.py   enhancement and binarization
+  geometry.py        explicit transforms and known-corner rectification
+  grid.py            module sampling, rendering, and MER
+  inference.py       finder-based orientation and grid inference
+  pipeline.py        integrated public recovery paths
+  decoding.py        optional ZXing-C++ adapter
+  evaluation.py      explicit benchmark metrics
+  cli.py             datamatrix-reconstruct entry point
+tests/                unit, integration, integrity, and anti-hint tests
+benchmark/            frozen configuration and compact results
+data/sample/          small public synthetic development fixtures
+docs/                 generated pipeline visual
+scripts/              benchmark and visual regeneration
+```
+
+## Design choices
+
+- **Synthetic-data-first:** every committed input and result is public and
+  reproducible without proprietary assets.
+- **Deterministic corruption:** fixed configurations and local seeded random
+  generators make transformations repeatable.
+- **Strict image contracts:** public operations validate two-dimensional
+  `uint8` grayscale or canonical binary inputs and do not mutate caller data.
+- **Separated geometry:** known-corner rectification is explicit and never
+  presented as automatic localization.
+- **Structural inference:** finder-pattern agreement, pitch consistency, and
+  sampling confidence rank grid/orientation candidates.
+- **Central-cell sampling:** sampling avoids uncertain cell boundaries before
+  square, un-antialiased rendering.
+- **Explicit rejection:** insufficient or ambiguous evidence raises a recovery
+  error instead of returning a guessed grid.
+- **Independent validation:** [ZXing-C++](https://github.com/zxing-cpp/zxing-cpp)
+  is an external standards decoder, not original decoder work.
+- **Evaluation separation:** the frozen benchmark is distinct from development
+  fixtures and reports every configured case.
+
+Reconstructed decoder validation adds one light module around the symbol. This
+padding is excluded from the inferred grid and MER, following the
+[GS1 DataMatrix quiet-zone guidance](https://ref.gs1.org/guidelines/datamatrix/).
+
+## Limitations
+
+- All benchmark data is synthetic.
+- Arbitrary-scene localization and automatic corner detection are not
+  implemented.
+- Geometrically distorted inputs require four region corners supplied by the
+  caller.
+- Inference expects one approximately rectified symbol with surrounding light
+  background/quiet-zone pixels.
+- Destructive occlusion can remove encoded information and remain unrecoverable.
+- ZXing-C++ is an external validation dependency, not an original decoder.
+- Benchmark measurements are not real-world, industrial, deployment, or
+  production metrics.
+
+## Provenance
+
+This self-contained implementation is informed by earlier professional
+computer-vision experimentation with degraded DataMatrix imagery. Proprietary
+datasets, imagery, coordinates, models, deployment assets, internal source
+code, and implementation details are intentionally excluded.
+
+## Development
 
 ```shell
 python -m ruff check .
@@ -204,37 +245,6 @@ python -m ruff format --check .
 python -m pytest
 ```
 
-CI installs the project and development/synthetic extras, checks Ruff lint and
-formatting, and runs the test suite on the declared Python 3.11 floor. The full
-35-case benchmark is intentionally not repeated in CI; a deterministic
-integration smoke test covers its orchestration and artifact stability.
-
-## Limitations
-
-- Evaluation data is synthetic and does not model the full distribution of
-  real imaging failures.
-- Arbitrary-scene localization and automatic geometric corner detection are not
-  implemented.
-- Geometrically distorted inputs require four known region corners supplied by
-  the caller.
-- Finder inference assumes one roughly rectified symbol surrounded by light
-  background/quiet-zone pixels.
-- Severe information-destroying occlusion can introduce module errors or make a
-  symbol unrecoverable.
-- Decoding uses optional external ZXing-C++, not an original decoder.
-- The reported measurements are not industrial, deployment, or production
-  performance claims.
-
-## Historical motivation and exclusions
-
-This self-contained implementation is informed by earlier professional
-computer-vision experimentation with degraded DataMatrix imagery. Proprietary
-datasets, imagery, models, coordinates, deployment assets, and internal
-implementation details are intentionally excluded.
-
-The sanitized implementation represents blur/image enhancement,
-rotation/known-corner reintegration, module squaring/reconstruction, and
-external barcode validation. Earlier contour and Laplacian experiments,
-nearest-neighbour filling, object detection, annotation automation, API work,
-and deployment work are intentionally excluded because this benchmark did not
-demonstrate a need for them in the public classical-CV reconstruction core.
+[GitHub Actions](.github/workflows/ci.yml) installs the development and synthetic
+extras on Python 3.11, runs Ruff lint and formatting checks, and runs the test
+suite. It requires no secrets, datasets, external APIs, or private assets.
