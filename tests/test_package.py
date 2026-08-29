@@ -8,7 +8,17 @@ from datamatrix_reconstruction import BoundingBox, ImageShape, Point
 
 def test_package_imports_with_expected_public_api() -> None:
     assert package.__version__ == "0.1.0"
-    assert package.__all__ == ("BoundingBox", "ImageShape", "Point", "__version__")
+    assert package.__all__ == (
+        "BoundingBox",
+        "ImageShape",
+        "Point",
+        "RecoveryConfig",
+        "RecoveryError",
+        "RecoveryResult",
+        "__version__",
+        "recover_rectified",
+        "recover_with_known_corners",
+    )
 
 
 def test_bounding_box_exposes_exclusive_bounds_and_area() -> None:

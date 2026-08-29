@@ -1,0 +1,1581 @@
+{
+  "benchmark_config_sha256": "4db893217b84ee9c3907adfd6bfc4246da9ebc02120ae225a0022fce38c51ac6",
+  "case_count": 35,
+  "cases": [
+    {
+      "candidate_margin": 0.03732174688057033,
+      "case_id": "clean-control-001",
+      "category": "CLEAN_CONTROL",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-001"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-001"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-001"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-001",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8101,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.03658645276292327,
+      "case_id": "clean-control-002",
+      "category": "CLEAN_CONTROL",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-002"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-002"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-002"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-002",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8102,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.03928253119429581,
+      "case_id": "clean-control-003",
+      "category": "CLEAN_CONTROL",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-003"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-003"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-003"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-003",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8103,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.039527629233511496,
+      "case_id": "clean-control-004",
+      "category": "CLEAN_CONTROL",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-004"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-004"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-004"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-004",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8104,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.03977272727272718,
+      "case_id": "clean-control-005",
+      "category": "CLEAN_CONTROL",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-005"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-005"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-005"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-005",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8105,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.03658645276292327,
+      "case_id": "photometric-mild-001",
+      "category": "PHOTOMETRIC_MILD",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-002"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-002"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-002"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-002",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8106,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.03928253119429581,
+      "case_id": "photometric-mild-002",
+      "category": "PHOTOMETRIC_MILD",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-003"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-003"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-003"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-003",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8107,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.03946635472370763,
+      "case_id": "photometric-mild-003",
+      "category": "PHOTOMETRIC_MILD",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-004"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-004"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-004"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-004",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8108,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.03977272727272718,
+      "case_id": "photometric-mild-004",
+      "category": "PHOTOMETRIC_MILD",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-005"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-005"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-005"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-005",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8109,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.03879233511586444,
+      "case_id": "photometric-mild-005",
+      "category": "PHOTOMETRIC_MILD",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-006"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-006"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-006"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-006",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8110,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.03906807040998206,
+      "case_id": "photometric-moderate-001",
+      "category": "PHOTOMETRIC_MODERATE",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-003"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-003"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-003"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-003",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8111,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.0512366310160427,
+      "case_id": "photometric-moderate-002",
+      "category": "PHOTOMETRIC_MODERATE",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-004"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-004"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-004"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-004",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8112,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.04221018781565655,
+      "case_id": "photometric-moderate-003",
+      "category": "PHOTOMETRIC_MODERATE",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-005"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-005"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-005"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-005",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 0.99462890625,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8113,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.039221256684491945,
+      "case_id": "photometric-moderate-004",
+      "category": "PHOTOMETRIC_MODERATE",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-006"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-006"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-006"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-006",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8114,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.037107286096256686,
+      "case_id": "photometric-moderate-005",
+      "category": "PHOTOMETRIC_MODERATE",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-007"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-007"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-007"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-007",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8115,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.05341379094251342,
+      "case_id": "photometric-severe-001",
+      "category": "PHOTOMETRIC_SEVERE",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-004"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-004"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-004"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-004",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 0.9871419270833334,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8116,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.04696203055085668,
+      "case_id": "photometric-severe-002",
+      "category": "PHOTOMETRIC_SEVERE",
+      "decode": {
+        "input": {
+          "exact_match": false,
+          "failure_reason": "no_datamatrix_found",
+          "returned": false,
+          "text": null
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-005"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-005"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-005",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 0.9567057291666667,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8117,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.04209846169071085,
+      "case_id": "photometric-severe-003",
+      "category": "PHOTOMETRIC_SEVERE",
+      "decode": {
+        "input": {
+          "exact_match": false,
+          "failure_reason": "no_datamatrix_found",
+          "returned": false,
+          "text": null
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-006"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-006"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-006",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 0.9482421875,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8118,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.04078332945951024,
+      "case_id": "photometric-severe-004",
+      "category": "PHOTOMETRIC_SEVERE",
+      "decode": {
+        "input": {
+          "exact_match": false,
+          "failure_reason": "no_datamatrix_found",
+          "returned": false,
+          "text": null
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-007"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-007"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-007",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 0.97607421875,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8119,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.04273115786590209,
+      "case_id": "photometric-severe-005",
+      "category": "PHOTOMETRIC_SEVERE",
+      "decode": {
+        "input": {
+          "exact_match": false,
+          "failure_reason": "no_datamatrix_found",
+          "returned": false,
+          "text": null
+        },
+        "preprocessed": {
+          "exact_match": false,
+          "failure_reason": "no_datamatrix_found",
+          "returned": false,
+          "text": null
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-008"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-008",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 0.9070638020833334,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8120,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.03943954712566855,
+      "case_id": "occlusion-001",
+      "category": "OCCLUSION",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-005"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-005"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-005"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-005",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 0.9873046875,
+      "module_error_rate": 0.015625,
+      "orientation_exact": true,
+      "seed": 8121,
+      "status": "MODULE_ERRORS"
+    },
+    {
+      "candidate_margin": 0.03797853303253107,
+      "case_id": "occlusion-002",
+      "category": "OCCLUSION",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-006"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-006"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-006"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-006",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 0.98291015625,
+      "module_error_rate": 0.01171875,
+      "orientation_exact": true,
+      "seed": 8122,
+      "status": "MODULE_ERRORS"
+    },
+    {
+      "candidate_margin": 0.037666415998217406,
+      "case_id": "occlusion-003",
+      "category": "OCCLUSION",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-007"
+        },
+        "preprocessed": {
+          "exact_match": false,
+          "failure_reason": "no_datamatrix_found",
+          "returned": false,
+          "text": null
+        },
+        "reconstructed": {
+          "exact_match": false,
+          "failure_reason": "no_datamatrix_found",
+          "returned": false,
+          "text": null
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-007",
+      "failure_message": null,
+      "finder_score": 0.9375,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 0.998046875,
+      "module_error_rate": 0.01953125,
+      "orientation_exact": true,
+      "seed": 8123,
+      "status": "MODULE_ERRORS"
+    },
+    {
+      "candidate_margin": 0.03877127200311936,
+      "case_id": "occlusion-004",
+      "category": "OCCLUSION",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-008"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-008"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-008"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-008",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 0.98779296875,
+      "module_error_rate": 0.05078125,
+      "orientation_exact": true,
+      "seed": 8124,
+      "status": "MODULE_ERRORS"
+    },
+    {
+      "candidate_margin": null,
+      "case_id": "occlusion-005",
+      "category": "OCCLUSION",
+      "decode": {
+        "input": {
+          "exact_match": false,
+          "failure_reason": "no_datamatrix_found",
+          "returned": false,
+          "text": null
+        },
+        "preprocessed": {
+          "exact_match": false,
+          "failure_reason": "no_datamatrix_found",
+          "returned": false,
+          "text": null
+        },
+        "reconstructed": {
+          "exact_match": false,
+          "failure_reason": "not_attempted",
+          "returned": false,
+          "text": null
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-001",
+      "failure_message": "grid inference is ambiguous because the candidate margin is too small",
+      "finder_score": null,
+      "grid_shape_exact": false,
+      "inference_accepted": false,
+      "inferred_grid_shape": null,
+      "inferred_orientation_degrees": null,
+      "mean_sampling_confidence": null,
+      "module_error_rate": null,
+      "orientation_exact": false,
+      "seed": 8125,
+      "status": "GRID_INFERENCE_REJECTED"
+    },
+    {
+      "candidate_margin": 0.03879233511586444,
+      "case_id": "geometry-rotation-001",
+      "category": "GEOMETRY",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-006"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-006"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-006"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-006",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8126,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.03658645276292327,
+      "case_id": "geometry-rotation-002",
+      "category": "GEOMETRY",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-007"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-007"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-007"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-007",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8127,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.03928253119429581,
+      "case_id": "geometry-perspective-001",
+      "category": "GEOMETRY",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-008"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-008"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-008"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-008",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8128,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.03732174688057033,
+      "case_id": "geometry-perspective-002",
+      "category": "GEOMETRY",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-001"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-001"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-001"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-001",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8129,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.03658645276292327,
+      "case_id": "geometry-combined-001",
+      "category": "GEOMETRY",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-002"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-002"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-002"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-002",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8130,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.03637199197860952,
+      "case_id": "combined-001",
+      "category": "COMBINED",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-007"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-007"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-007"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-007",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8131,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.040079099821746844,
+      "case_id": "combined-002",
+      "category": "COMBINED",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-008"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-008"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-008"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-008",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 1.0,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8132,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.03744621072860954,
+      "case_id": "combined-003",
+      "category": "COMBINED",
+      "decode": {
+        "input": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-001"
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-001"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-001"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-001",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 0.99755859375,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8133,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.059362259587482535,
+      "case_id": "combined-004",
+      "category": "COMBINED",
+      "decode": {
+        "input": {
+          "exact_match": false,
+          "failure_reason": "no_datamatrix_found",
+          "returned": false,
+          "text": null
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-002"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-002"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-002",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 0.9684244791666666,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8134,
+      "status": "SUCCESS"
+    },
+    {
+      "candidate_margin": 0.039592733400178326,
+      "case_id": "combined-005",
+      "category": "COMBINED",
+      "decode": {
+        "input": {
+          "exact_match": false,
+          "failure_reason": "no_datamatrix_found",
+          "returned": false,
+          "text": null
+        },
+        "preprocessed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-003"
+        },
+        "reconstructed": {
+          "exact_match": true,
+          "failure_reason": null,
+          "returned": true,
+          "text": "BENCH-DM-003"
+        }
+      },
+      "expected_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "expected_orientation_degrees": 0,
+      "expected_payload": "BENCH-DM-003",
+      "failure_message": null,
+      "finder_score": 1.0,
+      "grid_shape_exact": true,
+      "inference_accepted": true,
+      "inferred_grid_shape": {
+        "columns": 32,
+        "rows": 8
+      },
+      "inferred_orientation_degrees": 0,
+      "mean_sampling_confidence": 0.9690755208333334,
+      "module_error_rate": 0.0,
+      "orientation_exact": true,
+      "seed": 8135,
+      "status": "SUCCESS"
+    }
+  ],
+  "decode_quiet_zone_modules": 1,
+  "decoder": "ZXing-C++",
+  "schema_version": 1
+}

@@ -15,6 +15,9 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+decode = [
+  "zxing-cpp>=3.0.0",
+]
 synthetic = [
   "Pillow>=10",
   "zxing-cpp>=3.0.0",
@@ -23,6 +26,9 @@ dev = [
   "pytest>=8",
   "ruff>=0.6",
 ]
+
+[project.scripts]
+datamatrix-reconstruct = "datamatrix_reconstruction.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

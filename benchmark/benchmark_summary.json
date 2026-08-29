@@ -1,0 +1,413 @@
+{
+  "benchmark_config_sha256": "4db893217b84ee9c3907adfd6bfc4246da9ebc02120ae225a0022fce38c51ac6",
+  "case_count": 35,
+  "categories": {
+    "CLEAN_CONTROL": {
+      "cases": 5,
+      "decode_exact": {
+        "input": {
+          "count": 5,
+          "denominator": 5,
+          "rate": 1.0
+        },
+        "preprocessed": {
+          "count": 5,
+          "denominator": 5,
+          "rate": 1.0
+        },
+        "reconstructed": {
+          "count": 5,
+          "denominator": 5,
+          "rate": 1.0
+        }
+      },
+      "grid_shape_exact_accepted_cases": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "grid_shape_exact_all_cases": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "inference_acceptance": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "module_error_rate": {
+        "denominator": 5,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0
+      },
+      "orientation_exact": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "status_counts": {
+        "SUCCESS": 5
+      },
+      "wrongly_accepted": 0
+    },
+    "COMBINED": {
+      "cases": 5,
+      "decode_exact": {
+        "input": {
+          "count": 3,
+          "denominator": 5,
+          "rate": 0.6
+        },
+        "preprocessed": {
+          "count": 5,
+          "denominator": 5,
+          "rate": 1.0
+        },
+        "reconstructed": {
+          "count": 5,
+          "denominator": 5,
+          "rate": 1.0
+        }
+      },
+      "grid_shape_exact_accepted_cases": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "grid_shape_exact_all_cases": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "inference_acceptance": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "module_error_rate": {
+        "denominator": 5,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0
+      },
+      "orientation_exact": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "status_counts": {
+        "SUCCESS": 5
+      },
+      "wrongly_accepted": 0
+    },
+    "GEOMETRY": {
+      "cases": 5,
+      "decode_exact": {
+        "input": {
+          "count": 5,
+          "denominator": 5,
+          "rate": 1.0
+        },
+        "preprocessed": {
+          "count": 5,
+          "denominator": 5,
+          "rate": 1.0
+        },
+        "reconstructed": {
+          "count": 5,
+          "denominator": 5,
+          "rate": 1.0
+        }
+      },
+      "grid_shape_exact_accepted_cases": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "grid_shape_exact_all_cases": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "inference_acceptance": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "module_error_rate": {
+        "denominator": 5,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0
+      },
+      "orientation_exact": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "status_counts": {
+        "SUCCESS": 5
+      },
+      "wrongly_accepted": 0
+    },
+    "OCCLUSION": {
+      "cases": 5,
+      "decode_exact": {
+        "input": {
+          "count": 4,
+          "denominator": 5,
+          "rate": 0.8
+        },
+        "preprocessed": {
+          "count": 3,
+          "denominator": 5,
+          "rate": 0.6
+        },
+        "reconstructed": {
+          "count": 3,
+          "denominator": 5,
+          "rate": 0.6
+        }
+      },
+      "grid_shape_exact_accepted_cases": {
+        "count": 4,
+        "denominator": 4,
+        "rate": 1.0
+      },
+      "grid_shape_exact_all_cases": {
+        "count": 4,
+        "denominator": 5,
+        "rate": 0.8
+      },
+      "inference_acceptance": {
+        "count": 4,
+        "denominator": 5,
+        "rate": 0.8
+      },
+      "module_error_rate": {
+        "denominator": 4,
+        "max": 0.05078125,
+        "mean": 0.0244140625,
+        "median": 0.017578125
+      },
+      "orientation_exact": {
+        "count": 4,
+        "denominator": 5,
+        "rate": 0.8
+      },
+      "status_counts": {
+        "GRID_INFERENCE_REJECTED": 1,
+        "MODULE_ERRORS": 4
+      },
+      "wrongly_accepted": 0
+    },
+    "PHOTOMETRIC_MILD": {
+      "cases": 5,
+      "decode_exact": {
+        "input": {
+          "count": 5,
+          "denominator": 5,
+          "rate": 1.0
+        },
+        "preprocessed": {
+          "count": 5,
+          "denominator": 5,
+          "rate": 1.0
+        },
+        "reconstructed": {
+          "count": 5,
+          "denominator": 5,
+          "rate": 1.0
+        }
+      },
+      "grid_shape_exact_accepted_cases": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "grid_shape_exact_all_cases": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "inference_acceptance": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "module_error_rate": {
+        "denominator": 5,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0
+      },
+      "orientation_exact": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "status_counts": {
+        "SUCCESS": 5
+      },
+      "wrongly_accepted": 0
+    },
+    "PHOTOMETRIC_MODERATE": {
+      "cases": 5,
+      "decode_exact": {
+        "input": {
+          "count": 5,
+          "denominator": 5,
+          "rate": 1.0
+        },
+        "preprocessed": {
+          "count": 5,
+          "denominator": 5,
+          "rate": 1.0
+        },
+        "reconstructed": {
+          "count": 5,
+          "denominator": 5,
+          "rate": 1.0
+        }
+      },
+      "grid_shape_exact_accepted_cases": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "grid_shape_exact_all_cases": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "inference_acceptance": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "module_error_rate": {
+        "denominator": 5,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0
+      },
+      "orientation_exact": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "status_counts": {
+        "SUCCESS": 5
+      },
+      "wrongly_accepted": 0
+    },
+    "PHOTOMETRIC_SEVERE": {
+      "cases": 5,
+      "decode_exact": {
+        "input": {
+          "count": 1,
+          "denominator": 5,
+          "rate": 0.2
+        },
+        "preprocessed": {
+          "count": 4,
+          "denominator": 5,
+          "rate": 0.8
+        },
+        "reconstructed": {
+          "count": 5,
+          "denominator": 5,
+          "rate": 1.0
+        }
+      },
+      "grid_shape_exact_accepted_cases": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "grid_shape_exact_all_cases": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "inference_acceptance": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "module_error_rate": {
+        "denominator": 5,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0
+      },
+      "orientation_exact": {
+        "count": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "status_counts": {
+        "SUCCESS": 5
+      },
+      "wrongly_accepted": 0
+    }
+  },
+  "geometric_cases_use_known_corners": true,
+  "module_error_rate_excludes_rejected_or_shape-mismatched_cases": true,
+  "overall": {
+    "cases": 35,
+    "decode_exact": {
+      "input": {
+        "count": 28,
+        "denominator": 35,
+        "rate": 0.8
+      },
+      "preprocessed": {
+        "count": 32,
+        "denominator": 35,
+        "rate": 0.9142857142857143
+      },
+      "reconstructed": {
+        "count": 33,
+        "denominator": 35,
+        "rate": 0.9428571428571428
+      }
+    },
+    "grid_shape_exact_accepted_cases": {
+      "count": 34,
+      "denominator": 34,
+      "rate": 1.0
+    },
+    "grid_shape_exact_all_cases": {
+      "count": 34,
+      "denominator": 35,
+      "rate": 0.9714285714285714
+    },
+    "inference_acceptance": {
+      "count": 34,
+      "denominator": 35,
+      "rate": 0.9714285714285714
+    },
+    "module_error_rate": {
+      "denominator": 34,
+      "max": 0.05078125,
+      "mean": 0.0028722426470588237,
+      "median": 0.0
+    },
+    "orientation_exact": {
+      "count": 34,
+      "denominator": 35,
+      "rate": 0.9714285714285714
+    },
+    "status_counts": {
+      "GRID_INFERENCE_REJECTED": 1,
+      "MODULE_ERRORS": 4,
+      "SUCCESS": 30
+    },
+    "wrongly_accepted": 0
+  },
+  "schema_version": 1,
+  "synthetic_only": true
+}
