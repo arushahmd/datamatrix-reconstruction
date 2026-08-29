@@ -8,8 +8,6 @@ It combines preprocessing, known-corner geometric rectification, automatic
 orientation and module-grid inference from DataMatrix finder structure, module
 sampling, square-cell reconstruction, and optional ZXing-C++ decoding.
 
-![Synthetic DataMatrix recovery pipeline](docs/pipeline-overview.png)
-
 ## What it does
 
 Given one approximately rectified grayscale DataMatrix symbol with surrounding
@@ -24,6 +22,38 @@ light background, the pipeline automatically:
 For perspective-distorted inputs, a separate API first rectifies a region from
 four corners supplied by the caller. The project does not locate symbols or
 corners in arbitrary scenes.
+
+## Historical project examples
+
+Selected visuals from the earlier professional DataMatrix R&D work that
+motivated this public reimplementation show the original microscopic imaging
+context, reconstruction stages, and detector output.
+
+These owner-authorized images are included for portfolio context only. They are
+not inputs to the synthetic benchmark, and the benchmark metrics below are not
+measured on these historical examples.
+
+<p align="center">
+  <a href="docs/historical/reconstruction-stages.png">
+    <img src="docs/historical/reconstruction-stages.png"
+         alt="Historical DataMatrix reconstruction stages"
+         width="31%" />
+  </a>
+  <a href="docs/historical/microscopic-datamatrix.png">
+    <img src="docs/historical/microscopic-datamatrix.png"
+         alt="Historical microscopic DataMatrix source image with 50 micrometre scale bar"
+         width="31%" />
+  </a>
+  <a href="docs/historical/detector-output.png">
+    <img src="docs/historical/detector-output.png"
+         alt="Historical DataMatrix detector output with DM and NoDM predictions"
+         width="31%" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Left to right: reconstruction stages; microscopic source; detector output.</sub>
+</p>
 
 ## Results
 
@@ -89,6 +119,13 @@ optional independent ZXing-C++ validation
 | Symbol-extent inference | Desired rectified output shape | Automatic corner detection |
 | Orientation and grid-shape inference |  | Learned object detection |
 | Finder validation, sampling, reconstruction |  |  |
+
+### Reproducible synthetic pipeline
+
+![Synthetic DataMatrix recovery pipeline](docs/pipeline-overview.png)
+
+This pipeline overview is generated entirely from public synthetic inputs and
+remains separate from the historical project visuals.
 
 Recovery results retain preprocessing and rectification metadata, image hashes,
 the inferred extent/orientation/grid, finder-score components, candidate score
@@ -164,7 +201,7 @@ Compact machine-readable artifacts are committed:
 The full benchmark is not repeated in CI. A deterministic integration smoke
 test covers orchestration and output stability.
 
-The pipeline visual can also be regenerated from public synthetic inputs:
+Regenerate the reproducible synthetic pipeline visual with:
 
 ```shell
 python scripts/generate_pipeline_visual.py
@@ -187,14 +224,15 @@ src/datamatrix_reconstruction/
 tests/                unit, integration, integrity, and anti-hint tests
 benchmark/            frozen configuration and compact results
 data/sample/          small public synthetic development fixtures
-docs/                 generated pipeline visual
+docs/                 reproducible pipeline visual and historical examples
 scripts/              benchmark and visual regeneration
 ```
 
 ## Design choices
 
-- **Synthetic-data-first:** every committed input and result is public and
-  reproducible without proprietary assets.
+- **Benchmark isolation:** benchmark inputs, transformations, reference grids,
+  and evaluation results are synthetic and reproducible. Selected historical
+  visuals are presentation-only and never enter the benchmark.
 - **Deterministic corruption:** fixed configurations and local seeded random
   generators make transformations repeatable.
 - **Strict image contracts:** public operations validate two-dimensional
@@ -233,9 +271,11 @@ padding is excluded from the inferred grid and MER, following the
 ## Provenance
 
 This self-contained implementation is informed by earlier professional
-computer-vision experimentation with degraded DataMatrix imagery. Proprietary
-datasets, imagery, coordinates, models, deployment assets, internal source
-code, and implementation details are intentionally excluded.
+computer-vision experimentation with degraded DataMatrix imagery. Selected
+historical project visuals are included for portfolio context only and are not
+used by the implementation or synthetic benchmark. Historical datasets,
+annotations, coordinates, models, deployment assets, internal source code, and
+private implementation details remain excluded.
 
 ## Development
 
